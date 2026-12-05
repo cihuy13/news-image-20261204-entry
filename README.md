@@ -13,7 +13,7 @@ illustrated front-page image held in this repository, `entry.png`
 on every run.
 
 The image is an illustrated front page for Friday 4 December 2026:
-39 sourced stories, 15 pictured cards, a pinned world map, 24 briefs,
+29 sourced stories, 15 pictured cards, a pinned world map, 14 briefs,
 and a date-check strip naming near-date stories that are not
 4 December news. Scenes are drawn editorial artwork, not photographs.
 
